@@ -6,7 +6,7 @@
   "private": true,
   "devDependencies": {
     "@angular-builders/custom-esbuild": "^22.0.0",
-    "@angular/build": "22.1.9",
+    "@angular/build": "22.3.2",
     "@angular/language-service": "22.2.3",
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.1.1",
